@@ -1,0 +1,24 @@
+# Virtual environment
+sns-app
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Streamlit
+.streamlit/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets files
+secrets.*
+
+# Working files
+wfile.*
